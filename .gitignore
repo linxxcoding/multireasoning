@@ -1,0 +1,15 @@
+/tmp
+/images
+/submissions
+**metadata_labeled.json**
+.DS_Store
+/data
+/outputs
+/third_party
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+2025/captions/
+2026/assets/
+2026/image-deduplication/example_questions/
